@@ -169,8 +169,8 @@ export default function DeskLeaseToolProjectPage() {
               <div className="rounded-xl overflow-hidden shadow-md cursor-zoom-in" onClick={() => setLightbox("/desklease1.png")}>
                 <img src="/desklease1.png" alt="Desk Lease Tool — interactive floor plan color-coded by contract status" className="w-full h-auto" />
               </div>
-              <div className="rounded-xl overflow-hidden shadow-md cursor-zoom-in" onClick={() => setLightbox("/desklease2.png")}>
-                <img src="/desklease2.png" alt="Plan Mode — testing desk moves without changing the live layout" className="w-full h-auto" />
+              <div className="rounded-xl overflow-hidden shadow-md cursor-zoom-in" onClick={() => setLightbox("/desklease4.png")}>
+                <img src="/desklease4.png" alt="Customer plan details with billing period, status and Stripe link" className="w-full h-auto" />
               </div>
             </div>
 
@@ -183,8 +183,8 @@ export default function DeskLeaseToolProjectPage() {
             <div className="rounded-xl overflow-hidden shadow-md cursor-zoom-in" onClick={() => setLightbox("/desklease3.png")}>
               <img src="/desklease3.png" alt="Customer table with billing cycle, next payment, MRR and ARR" className="w-full h-auto" />
             </div>
-            <div className="rounded-xl overflow-hidden shadow-md cursor-zoom-in" onClick={() => setLightbox("/desklease4.png")}>
-              <img src="/desklease4.png" alt="Customer plan details with billing period, status and Stripe link" className="w-full h-auto" />
+            <div className="rounded-xl overflow-hidden shadow-md cursor-zoom-in" onClick={() => setLightbox("/desklease2.png")}>
+              <img src="/desklease2.png" alt="Plan Mode — testing desk moves without changing the live layout" className="w-full h-auto" />
             </div>
           </div>
         </section>
