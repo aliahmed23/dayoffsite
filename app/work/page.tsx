@@ -12,6 +12,7 @@ const projects = [
   { name: "imessage - Did you pay?", category: "FUNNEL",           slug: "orion",   bg: "#111111", img: "/pay%20message.png" },
   { name: "Mission Control Center", category: "COMMAND CENTER",    slug: "solace",  bg: "#FFD8C2", img: "/miscont1.png" },
   { name: "Instant Shopify",        category: "COMMERCE",          slug: "veil",    bg: "#FFC400", img: "/shopd1.png" },
+  { name: "Desk Lease Tool",        category: "OPERATIONS PLATFORM", slug: "desk-lease-tool", bg: "#0057FF", img: "/desklease1.png" },
 ] as const;
 
 function ProjectCard({ name, category, slug, bg, img }: { name: string; category: string; slug: string; bg: string; img?: string }) {

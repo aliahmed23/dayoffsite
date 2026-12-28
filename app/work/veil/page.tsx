@@ -195,8 +195,8 @@ export default function VeilProjectPage() {
         <section className="w-full px-6 md:px-12 py-12 border-t border-[#e4e3df]">
           <div className="max-w-container mx-auto flex items-center justify-between">
             <span className="font-jakarta text-xs tracking-[0.1em] font-bold text-do-gray uppercase">Next project</span>
-            <a href="/work/flare" className="group inline-flex items-center gap-3 font-serif font-light text-2xl text-do-black hover:text-do-blue transition-colors duration-150">
-              Bobby Bot <span className="font-sans text-base transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1">↗</span>
+            <a href="/work/desk-lease-tool" className="group inline-flex items-center gap-3 font-serif font-light text-2xl text-do-black hover:text-do-blue transition-colors duration-150">
+              Desk Lease Tool <span className="font-sans text-base transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1">↗</span>
             </a>
           </div>
         </section>
